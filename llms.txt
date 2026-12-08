@@ -1,0 +1,11 @@
+# microarchi.tech
+
+> microarchi.tech is the website of 台灣行動微型建築有限公司 (Taiwan Mobile Micro-Architecture Co., Ltd.), a Taipei studio that designs and manufactures mobile micro-architecture, intelligent building tools and compact spatial systems, combining AI software with modular hardware.
+
+The company was established in 2014 and is based in Taipei, Taiwan. Contact: dev@microarchi.tech.
+
+## Company
+- [Home](https://microarchi.tech/): what the studio builds, company details and contact
+
+## Source
+- [microarchi.tech on GitHub](https://github.com/hexawulf/microarchi.tech): source of this one-page site (MIT)
